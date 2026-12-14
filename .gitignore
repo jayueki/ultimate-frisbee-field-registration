@@ -1,0 +1,37 @@
+
+# ==========================================
+# Input Footage
+# ==========================================
+/data/
+
+# ==========================================
+# Experiments
+# ==========================================
+/experiments/
+
+# ==========================================
+# Generated Videos
+# ==========================================
+# Exclude overlays while preserving CSVs,
+# homographies, anchor discoveries, and previews.
+overlay.mp4
+
+# Exclude other video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# ==========================================
+# OS and IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ==========================================
+# Secrets
+# ==========================================
+.env
+.env.*
+!.env.example

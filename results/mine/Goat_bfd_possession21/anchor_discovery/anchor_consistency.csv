@@ -1,0 +1,4 @@
+anchor_a,anchor_b,status,sift_matches,sift_inliers,inlier_ratio,median_error_m,p90_error_m,points_compared,orientation
+160,198,comparable,2376,2196,0.9242424242424242,60.61910890553666,295.7612619913875,63,rotated_180
+160,282,low_sift_quality,54,10,0.18518518518518517,,,0,
+198,282,low_sift_quality,69,14,0.2028985507246377,,,0,

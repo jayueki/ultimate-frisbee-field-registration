@@ -1,0 +1,8 @@
+Total frames: 455
+Valid homographies: 0
+Direct: 0
+Lookback: 0
+Unregistered: 455
+Availability: 0.00%
+NOTE: availability is not visual correctness. Lookback is the original
+baseline behavior and does not compensate for camera movement.
